@@ -1,0 +1,36 @@
+2026-01-16 01:39:14,756 | INFO | START TEST | Chennai -> Mumbai | 22 January 2026
+2026-01-16 01:40:01,242 | INFO | Flights before price filter: 23
+2026-01-16 01:40:01,243 | INFO | Flights after price filter: 1
+2026-01-16 01:40:01,256 | INFO | Test Passed | Chennai -> Mumbai | Flights Saved: 1
+2026-01-16 01:40:01,670 | INFO | START TEST | Delhi -> Bangalore | 20 January 2026
+2026-01-16 01:40:47,892 | INFO | Flights before price filter: 30
+2026-01-16 01:40:47,893 | INFO | Flights after price filter: 29
+2026-01-16 01:40:47,940 | INFO | Test Passed | Delhi -> Bangalore | Flights Saved: 29
+2026-01-16 01:40:48,960 | INFO | START TEST | Hyderabad -> Delhi | 17 January 2026
+2026-01-16 01:41:35,381 | INFO | Flights before price filter: 29
+2026-01-16 01:41:35,384 | INFO | Flights after price filter: 29
+2026-01-16 01:41:35,411 | INFO | Test Passed | Hyderabad -> Delhi | Flights Saved: 29
+2026-01-16 01:41:35,803 | INFO | START TEST | Bangalore -> Chennai | 18 January 2026
+2026-01-16 01:42:21,395 | INFO | Flights before price filter: 24
+2026-01-16 01:42:21,396 | INFO | Flights after price filter: 0
+2026-01-16 01:42:21,397 | INFO | Test Passed | Bangalore -> Chennai | Flights not found between 4000 and 8000
+2026-01-16 01:42:21,801 | INFO | START TEST | Mumbai -> Hyderabad | 25 January 2026
+2026-01-16 01:43:07,374 | INFO | Flights before price filter: 29
+2026-01-16 01:43:07,375 | INFO | Flights after price filter: 27
+2026-01-16 01:43:07,433 | INFO | Test Passed | Mumbai -> Hyderabad | Flights Saved: 27
+2026-01-16 01:43:07,759 | INFO | START TEST | Pune -> Delhi | 28 January 2026
+2026-01-16 01:43:53,599 | INFO | Flights before price filter: 20
+2026-01-16 01:43:53,600 | INFO | Flights after price filter: 11
+2026-01-16 01:43:53,646 | INFO | Test Passed | Pune -> Delhi | Flights Saved: 11
+2026-01-16 01:43:53,972 | INFO | START TEST | Kolkata -> Mumbai | 30 January 2026
+2026-01-16 01:44:45,221 | INFO | Flights before price filter: 30
+2026-01-16 01:44:45,222 | INFO | Flights after price filter: 29
+2026-01-16 01:44:45,284 | INFO | Test Passed | Kolkata -> Mumbai | Flights Saved: 29
+2026-01-16 01:44:45,622 | INFO | START TEST | Ahmedabad -> Bangalore | 16 January 2026
+2026-01-16 01:45:31,123 | INFO | Flights before price filter: 21
+2026-01-16 01:45:31,124 | INFO | Flights after price filter: 3
+2026-01-16 01:45:31,182 | INFO | Test Passed | Ahmedabad -> Bangalore | Flights Saved: 3
+2026-01-16 01:45:31,528 | INFO | START TEST | Trichy -> Goa | 19 January 2026
+2026-01-16 01:46:16,996 | INFO | Flights before price filter: 10
+2026-01-16 01:46:16,997 | INFO | Flights after price filter: 1
+2026-01-16 01:46:17,056 | INFO | Test Passed | Trichy -> Goa | Flights Saved: 1

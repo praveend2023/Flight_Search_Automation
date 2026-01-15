@@ -1,0 +1,6 @@
+playwright
+pytest
+pytest-html
+pandas
+openpyxl
+pyyaml
